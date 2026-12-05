@@ -1,0 +1,125 @@
+:root {
+        --page-bg: #f5f8fc;
+        --line: #dee2e6;
+        --blue: #0d6efd;
+        --blue-soft: #e7f1ff;
+        --head-bg: #f0f6ff;
+        --green: #198754;
+        --green-dark: #146c43;
+    }
+
+    body {
+        background: var(--page-bg);
+    }
+
+    /* Barra superior */
+    .navbar.bg-light {
+        background-color: var(--blue) !important;
+    }
+    .navbar .navbar-text.text-dark {
+        color: #fff !important;
+        font-weight: 600;
+    }
+
+    /* Paneles */
+    .card {
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        box-shadow: none !important;
+        overflow: hidden;
+    }
+    .card-header {
+        background-color: var(--head-bg) !important;
+        color: #212529 !important;
+        border-bottom: 1px solid var(--line);
+    }
+    .card-header strong.text-white {
+        color: var(--green) !important;
+    }
+
+    /* Botones "+ Agregar" dentro del encabezado */
+    .card-header .btn-light {
+        background: var(--green);
+        border-color: var(--green);
+        color: #fff;
+    }
+    .card-header .btn-light:hover {
+        background: var(--green-dark);
+        border-color: var(--green-dark);
+        color: #fff;
+    }
+
+    /* Lista de ciudades */
+    .list-group-item {
+        border-left: 0;
+        border-right: 0;
+        color: #212529;
+    }
+    .list-group-item-action:hover {
+        background: #f8f9fa;
+    }
+    .list-group-item.list-group-item-primary {
+        background: var(--blue-soft);
+        color: #084298;
+    }
+
+    /* Tablas */
+    .table thead th {
+        color: #495057;
+        font-size: 0.78rem;
+        font-weight: 600;
+        border-bottom: 1px solid var(--line);
+        white-space: nowrap;
+    }
+    .table tbody td,
+    .table tbody th {
+        border-color: var(--line);
+    }
+    .table tbody tr.table-primary > * {
+        --bs-table-bg: var(--blue-soft);
+        --bs-table-color: #212529;
+    }
+
+    /* Editar / Eliminar en estilo contorno */
+    .table .btn {
+        border-radius: 4px;
+        font-size: 0.8rem;
+    }
+    .table .btn-warning {
+        background: transparent;
+        border-color: #ffc107;
+        color: #997404;
+    }
+    .table .btn-warning:hover {
+        background: #ffc107;
+        color: #000;
+    }
+    .table .btn-danger {
+        background: transparent;
+        border-color: #dc3545;
+        color: #dc3545;
+    }
+    .table .btn-danger:hover {
+        background: #dc3545;
+        color: #fff;
+    }
+
+    /* Formularios */
+    form.bg-light {
+        border-radius: 6px;
+    }
+    .form-control,
+    .form-select {
+        border-color: #ced4da;
+        border-radius: 6px;
+    }
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #86b7fe;
+        box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+    }
+
+    /* Mapa */
+    #mapa-rutas {
+        border-top: 1px solid var(--line);
+    }
